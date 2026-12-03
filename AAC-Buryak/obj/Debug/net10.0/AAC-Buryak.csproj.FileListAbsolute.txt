@@ -1,0 +1,14 @@
+C:\Users\herkulez\Documents\AAC-Buryak\bin\Debug\net10.0\AAC-Buryak.exe
+C:\Users\herkulez\Documents\AAC-Buryak\bin\Debug\net10.0\AAC-Buryak.deps.json
+C:\Users\herkulez\Documents\AAC-Buryak\bin\Debug\net10.0\AAC-Buryak.runtimeconfig.json
+C:\Users\herkulez\Documents\AAC-Buryak\bin\Debug\net10.0\AAC-Buryak.dll
+C:\Users\herkulez\Documents\AAC-Buryak\bin\Debug\net10.0\AAC-Buryak.pdb
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\AAC-Buryak.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\AAC-Buryak.AssemblyInfoInputs.cache
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\AAC-Buryak.AssemblyInfo.cs
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\AAC-Buryak.csproj.CoreCompileInputs.cache
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\AAC-Buryak.dll
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\refint\AAC-Buryak.dll
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\AAC-Buryak.pdb
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\AAC-Buryak.genruntimeconfig.cache
+C:\Users\herkulez\Documents\AAC-Buryak\obj\Debug\net10.0\ref\AAC-Buryak.dll
